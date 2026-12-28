@@ -19,6 +19,7 @@ The pipeline is developed using Python and PostgreSQL, with individual modules r
 - **pgAdmin 4** – PostgreSQL database management.
 - **Visual Studio Code** – Development environment.
 - **Git and GitHub** – Version control and project hosting.
+- **API Source:** [DummyJSON Carts API](https://dummyjson.com/carts)
 
 
 
@@ -33,7 +34,7 @@ The pipeline follows these stages:
 2. **Transformation:** Flatten the nested JSON response into structured records, with one row representing a product within a cart.
 3. **CSV Loading:** Write the transformed records into `records.csv` using Python's CSV module.
 4. **Data Validation:** Use Pandas to inspect the CSV data for missing values, duplicates, invalid values, data types, and business rule violations.
-5. **Database Loading:** Import the validated CSV records into a PostgreSQL table named `cart_products`.
+5. **Database Loading:** Import the validated CSV records into a PostgreSQL table named cart_products using pgAdmin 4.
 6. **SQL Validation and Analysis:** Run SQL queries to verify the imported records, check data integrity, and perform basic analysis.
 
 
@@ -139,7 +140,7 @@ SQL concepts applied include:
 ### 1. Clone the Repository
 
 ```bash
-git clone [repository-url]
+git clone https://github.com/Real-Chris205/api-csv-sql-pipeline.git
 cd api-csv-sql-pipeline
 ```
 
